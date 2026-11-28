@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container-fluid {
+    min-height: 100vh;
+    padding: 0;
+}
+
+.row {
+    margin: 0;
+    min-height: 100vh;
+    align-content: stretch;
+}
+
+.block {
+    min-height: 300px;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    color: white;
+}
+
+.block-1 {
+    background-color: #5084bd;
+}
+
+.block-2 {
+    background-color: #ffc000;
+}
+
+.block-3 {
+    background-color: #c00000;
+}
+/* Середні екрани: 992–1199px */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .block-1 {
+        background-color: #5084bd;
+        color: white;
+    }
+
+    .block-2 {
+        background-color: #ffc000;
+        color: white;
+    }
+
+    .block-3 {
+        background-color: #c00000;
+        color: white;
+    }
+}
+
+/* Малі екрани: 768–991px */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .block-1 {
+        background-color: #5084bd;
+        color: white;
+    }
+
+    .block-2 {
+        background-color: #ffc000;
+        color: white;
+    }
+
+    .block-3 {
+        background-color: #c00000;
+        color: white;
+    }
+}
+
+/* Крихітні екрани: до 767px */
+@media (max-width: 767.98px) {
+    .block-1 {
+        background-color: #5084bd;
+        color: white;
+    }
+
+    .block-2 {
+        background-color: #ffc000;
+        color: white;
+    }
+
+    .block-3 {
+        background-color: #c00000;
+        color: white;
+    }
+}

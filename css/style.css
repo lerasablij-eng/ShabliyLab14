@@ -1,0 +1,70 @@
+
+/* Загальні стилі сторінки */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Головний контейнер */
+.main {
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+/* Оформлення макета */
+.row {
+    margin: 0;
+}
+
+.block {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+/* Шапка */
+.header-left,
+.header-right {
+    height: 110px;
+}
+
+.header-left {
+    background-color: #f5d99b;
+    color: #555;
+}
+
+.header-right {
+    background-color: #fff;
+    color: red;
+}
+
+/* Основна частина */
+.menu-left,
+.content,
+.menu-right {
+    height: 110px;
+    background-color: #fff;
+    color: #555;
+}
+
+/* Підвал */
+.footer-left,
+.footer-right {
+    height: 90px;
+}
+
+.footer-left {
+    background-color: #fff;
+    color: blue;
+}
+
+.footer-right {
+    background-color: #f5d99b;
+    color: #555;
+}
